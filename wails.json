@@ -1,0 +1,27 @@
+
+{
+"name": "alerta_control_limpio",
+"frontend": {
+    "devserver": {
+      "port": 34115,
+      "ext": "ts,go,html,css"
+    },
+   "web": {
+   "devServer": {},
+"buils": {
+     "outputDir": "dist"}
+
+   }
+},
+
+
+"wailsjsDir": "./frontend/wailssjs",
+    "bindings": {
+"emitOnStartup": true
+
+},
+
+   "assets": {
+      "outputDir": "frontend/dist"}
+
+}
